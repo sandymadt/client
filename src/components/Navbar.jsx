@@ -1,7 +1,6 @@
 // ...existing code...
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import logo from '../assets/logo.png';
 import './Navbar.css';
 
 const pages = [
@@ -16,6 +15,7 @@ const pages = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const menuId = 'primary-navigation';
 
   const toggleMenu = () => setOpen(v => !v);
 
@@ -23,19 +23,21 @@ export default function Navbar() {
     <header className="site-nav">
       <div className="nav-inner container">
         <NavLink to="/" className="brand">
-          <img src="/logo.png" alt="Vishwakarma Wood Carvings" className="brand-logo" />
+          <img src="/logo.png" alt="" aria-hidden="true" className="brand-logo" />
           <span className="brand-text">Vishwakarma Wood Carvings</span>
         </NavLink>
-          
+
         <button
           className="nav-toggle md:hidden"
           aria-label="Toggle menu"
+          aria-controls={menuId}
+          aria-expanded={open}
           onClick={toggleMenu}
         >
           ☰
         </button>
 
-        <nav>
+        <nav id={menuId}>
           <ul className={`nav-links ${open ? 'open' : ''}`}>
             {pages.map(p => (
               <li key={p.to}>
