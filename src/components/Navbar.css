@@ -16,6 +16,7 @@
   padding: 0.2rem 2rem;
   max-width: 1400px;
   margin: 0 auto;
+  gap: 1rem;
 }
 
 .brand {
@@ -41,6 +42,7 @@
   font-size: 1.4rem;
   font-weight: 700;
   color: #1a1a1a;
+  line-height: 1.1;
 }
 
 .brand:hover .brand-logo {
@@ -107,13 +109,28 @@ nav {
 }
 
 @media (max-width: 768px) {
+  .nav-inner {
+    padding: 0.35rem 1rem;
+  }
+
+  .brand-logo {
+    height: 56px;
+  }
+
+  .brand-text {
+    font-size: 1rem;
+    margin-left: 0.65rem;
+  }
+
   .nav-toggle {
     display: block;
+    font-size: 1.35rem;
+    padding: 0.35rem;
   }
 
   .nav-links {
     position: absolute;
-    top: 60px;
+    top: 72px;
     left: 0;
     right: 0;
     background: #fff;
@@ -132,7 +149,7 @@ nav {
 
   .nav-links li {
     width: 100%;
-    padding: 1rem 2rem;
+    padding: 0.85rem 1.25rem;
     border-bottom: 1px solid #e5e5e5;
   }
 
@@ -145,6 +162,16 @@ nav {
   }
 
   .nav-links a::after {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .brand-logo {
+    height: 48px;
+  }
+
+  .brand-text {
     display: none;
   }
 }

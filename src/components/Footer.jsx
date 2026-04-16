@@ -14,7 +14,7 @@ const Footer = () => {
 
           {/* Brand Col */}
           <div className="lg:col-span-1">
-            <Link to="/" className="inline-flex items-center mb-4" aria-label="Vishwakarma Wood Carvings – Home">
+            <Link to="/" className="inline-flex items-center flex-wrap gap-2 mb-4" aria-label="Vishwakarma Wood Carvings – Home">
                 <img src="public/logo.png" alt="Vishwakarma Wood Carvings" className="footer-logo" />
                 <span className="footer-brand-text">Vishwakarma Wood Carvings</span>
             </Link>
@@ -22,7 +22,7 @@ const Footer = () => {
               Preserving the divine heritage of traditional wood carving since 1998.
               Each piece is a testament to the skill and spirit of our artisans.
             </p>
-            <div className="flex space-x-4" aria-label="Social media links">
+            <div className="flex flex-wrap gap-3" aria-label="Social media links">
               <a
                 href="https://instagram.com"
                 target="_blank"
