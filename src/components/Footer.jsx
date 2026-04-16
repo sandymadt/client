@@ -15,7 +15,7 @@ const Footer = () => {
           {/* Brand Col */}
           <div className="lg:col-span-1">
             <Link to="/" className="inline-flex items-center flex-wrap gap-2 mb-4" aria-label="Vishwakarma Wood Carvings – Home">
-                <img src="public/logo.png" alt="Vishwakarma Wood Carvings" className="footer-logo" />
+                <img src="/logo.png" alt="Vishwakarma Wood Carvings" className="footer-logo" />
                 <span className="footer-brand-text">Vishwakarma Wood Carvings</span>
             </Link>
             <p className="text-text-muted mb-4 text-sm leading-relaxed">

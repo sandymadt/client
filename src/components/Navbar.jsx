@@ -23,7 +23,7 @@ export default function Navbar() {
     <header className="site-nav">
       <div className="nav-inner container">
         <NavLink to="/" className="brand">
-          <img src="public/logo.png" alt="Vishwakarma Wood Carvings" className="brand-logo" />
+          <img src="/logo.png" alt="Vishwakarma Wood Carvings" className="brand-logo" />
           <span className="brand-text">Vishwakarma Wood Carvings</span>
         </NavLink>
           

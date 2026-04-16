@@ -22,7 +22,7 @@ const steps = [
       'Discussion of motifs, styles & cultural references',
       'Advance design estimate provided',
     ],
-    image: 'public/download.jfif',
+    image: '/download.jfif',
     imageAlt: 'Artisan consulting with a client over wood carving design plans',
     duration: '1–2 Days',
   },
