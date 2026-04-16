@@ -1,0 +1,20 @@
+{
+  "name": "Vishwakarma Wood Carvings",
+  "short_name": "Vishwakarma",
+  "description": "Handcrafted teak and rosewood art since 1998",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#8B4513",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "lifestyle"],
+  "lang": "en-IN"
+}

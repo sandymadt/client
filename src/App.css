@@ -1,0 +1,11 @@
+/*
+  App.css — Global app-level layout utilities.
+  Component and design-system styles live in src/index.css.
+*/
+
+/* Ensure app wrapper fills viewport height */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
