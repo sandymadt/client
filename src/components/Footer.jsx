@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin, Instagram, Facebook, Youtube, Send } from 'lucide-react';
+import { Mail, Phone, MapPin, Send } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
@@ -30,7 +30,7 @@ const Footer = () => {
                 aria-label="Follow us on Instagram"
                 className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
               >
-                <Instagram size={18} aria-hidden="true" />
+                <span className="text-[10px] font-bold uppercase tracking-[0.2em]" aria-hidden="true">IG</span>
               </a>
               <a
                 href="https://facebook.com"
@@ -39,7 +39,7 @@ const Footer = () => {
                 aria-label="Follow us on Facebook"
                 className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
               >
-                <Facebook size={18} aria-hidden="true" />
+                <span className="text-[10px] font-bold uppercase tracking-[0.2em]" aria-hidden="true">FB</span>
               </a>
               <a
                 href="https://youtube.com"
@@ -48,7 +48,7 @@ const Footer = () => {
                 aria-label="Watch us on YouTube"
                 className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all"
               >
-                <Youtube size={18} aria-hidden="true" />
+                <span className="text-[10px] font-bold uppercase tracking-[0.2em]" aria-hidden="true">YT</span>
               </a>
             </div>
           </div>
